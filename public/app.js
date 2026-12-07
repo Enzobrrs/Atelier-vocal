@@ -85,7 +85,7 @@ function appendTranscript(role, text) {
     currentRole = role;
     const row = document.createElement('div');
     row.className = `msg ${role}`;
-    row.innerHTML = `<span class="msg-role">${role === 'user' ? 'Vous' : 'Charon'}</span><span class="msg-text"></span>`;
+    row.innerHTML = `<span class="msg-role">${role === 'user' ? 'Vous' : 'Assistant'}</span><span class="msg-text"></span>`;
     transcriptList.appendChild(row);
     currentSpan = row.querySelector('.msg-text');
   }
@@ -331,7 +331,7 @@ document.querySelectorAll('.chip').forEach((chip) => {
 
 clearBtn.addEventListener('click', () => {
   transcriptList.innerHTML =
-    '<p class="transcript-empty">La transcription de votre échange apparaîtra ici avec discrétion.</p>';
+    '<p class="transcript-empty">Posez votre question à voix haute ou utilisez un raccourci ci-dessus.</p>';
   currentRole = null;
   currentSpan = null;
 });
