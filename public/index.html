@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Vocal — Gemini 4 Live</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&family=Noto+Sans+SC:wght@300;400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <span>Atelier Vocal</span>
+      </div>
+
+      <div class="meta">
+        <span class="lang-badge">EN · FR · 中文</span>
+        <span class="status-pill" id="statusPill">
+          <span class="status-dot"></span>
+          <span id="statusText">Prêt</span>
+        </span>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div>
+        <p class="eyebrow">Gemini 4 Live · Voix Charon</p>
+        <h1 class="headline">
+          Une conversation fluide,<br />
+          <em>en trois langues.</em>
+        </h1>
+        <p class="subcopy">
+          Parlez naturellement en français, en anglais ou en mandarin.
+          Vous pouvez interrompre votre assistant à tout moment.
+        </p>
+      </div>
+
+      <div class="orb-wrapper">
+        <div class="orb-ring" id="orbRing"></div>
+        <div class="orb" id="orb">
+          <div class="orb-core"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="toggleBtn" class="btn-primary" type="button">
+          <span id="btnIcon">●</span>
+          <span id="btnLabel">Démarrer la conversation</span>
+        </button>
+
+        <div class="quick-prompts">
+          <button class="chip" data-text="Bonjour, peux-tu te présenter brièvement ?">Français</button>
+          <button class="chip" data-text="Hello, please introduce yourself briefly.">English</button>
+          <button class="chip" data-text="你好，请用中文简短地介绍一下你自己。">中文</button>
+        </div>
+      </div>
+    </main>
+
+    <section class="transcript-panel" aria-live="polite">
+      <div class="transcript-header">
+        <span>Transcription en direct</span>
+        <button id="clearBtn" class="btn-text" type="button">Effacer</button>
+      </div>
+      <div id="transcriptList" class="transcript-list">
+        <p class="transcript-empty">
+          La transcription de votre échange apparaîtra ici avec discrétion.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
